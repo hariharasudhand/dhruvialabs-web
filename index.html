@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hari — Fractional CTO & CPTO | Enterprise AI Architect</title>
+<meta name="description" content="Fractional CTO & CPTO. Enterprise AI Architect. 25+ years in travel, fintech, AI & enterprise platforms. Available globally.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --w:#fff; --off:#f7f9fc;
+  --m:#7b1d2d; --md:#5c1520; --mt:#fdf0f2;
+  --b:#3b82f6; --bl:#60a5fa; --bll:#eff6ff; --bm:#2563eb;
+  --dk:#0c1425; --dk2:#1e2d42;
+  --g:#5a6a7e; --gl:#8fa1b5; --gll:#dde5ee; --gbg:#f0f4f8;
+  --fh:'Playfair Display',Georgia,serif;
+  --fb:'DM Sans',system-ui,sans-serif;
+}
+html{scroll-behavior:smooth;font-size:18px;}
+body{font-family:var(--fb);color:var(--dk);background:var(--w);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:999;height:60px;background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(221,229,238,0.8);box-shadow:0 2px 12px rgba(0,0,0,0.04);}
+.nw{max-width:1200px;margin:0 auto;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 2.2rem;}
+.nbrand{display:flex;align-items:center;gap:0.8rem;text-decoration:none;}
+.nbox{width:36px;height:36px;border-radius:8px;background:var(--m);display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:1rem;font-weight:700;color:#fff;flex-shrink:0;}
+.nname{font-family:var(--fh);font-size:1rem;font-weight:700;color:var(--dk);display:block;line-height:1.1;}
+.nsub{font-size:0.65rem;color:var(--gl);display:block;line-height:1.2;font-weight:400;}
+.nlinks{display:flex;align-items:center;gap:0;list-style:none;}
+.nlinks a{font-size:0.88rem;font-weight:500;text-decoration:none;color:var(--g);padding:0.4rem 0.9rem;border-radius:6px;transition:all .18s;white-space:nowrap;}
+.nlinks a:hover,.nlinks a.active{color:var(--m);}
+.ncta{background:var(--m)!important;color:#fff!important;font-weight:600!important;padding:0.42rem 1.3rem!important;border-radius:7px!important;margin-left:0.6rem;}
+.ncta:hover{background:var(--md)!important;}
+
+/* HERO */
+.hw{max-width:1200px;margin:0 auto;padding:0 2.2rem;}
+#home{padding:4rem 0 3rem;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:start;}
+.hleft{padding-top:1.5rem;}
+.hkick{display:inline-flex;align-items:center;gap:0.45rem;font-size:0.72rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--bm);margin-bottom:1.2rem;}
+.hkick::before{content:'';width:18px;height:2px;background:var(--b);border-radius:2px;}
+h1.hname{font-family:var(--fh);font-size:clamp(2.8rem,4vw,3.8rem);font-weight:800;line-height:1.04;color:var(--dk);margin-bottom:0.2rem;}
+.hfull{display:block;font-family:var(--fb);font-size:0.9rem;font-weight:400;color:var(--gl);font-style:italic;margin-bottom:1.3rem;}
+.hpills{display:flex;gap:0.45rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.hp{font-size:0.78rem;font-weight:600;padding:0.26rem 0.85rem;border-radius:20px;letter-spacing:0.03em;}
+.hp.b{color:var(--bm);background:var(--bll);border:1px solid #bfdbfe;}
+.hp.r{color:var(--m);background:var(--mt);border:1px solid #fbc5cf;}
+.hbio{font-size:1.05rem;line-height:1.72;color:var(--dk2);max-width:580px;margin-bottom:2rem;}
+.hbio strong{color:var(--dk);font-weight:600;}
+.hbtns{display:flex;gap:0.8rem;flex-wrap:wrap;margin-bottom:2rem;}
+.btnm{background:var(--m);color:#fff;padding:0.72rem 1.9rem;border-radius:8px;text-decoration:none;font-size:0.95rem;font-weight:600;transition:all .18s;box-shadow:0 3px 14px rgba(123,29,45,.22);}
+.btnm:hover{background:var(--md);transform:translateY(-1px);}
+.btng{border:1.5px solid var(--gll);color:var(--dk2);background:var(--w);padding:0.72rem 1.9rem;border-radius:8px;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .18s;}
+.btng:hover{border-color:var(--b);color:var(--bm);background:var(--bll);}
+.hlinks{display:flex;gap:1.5rem;flex-wrap:wrap;}
+.hl{display:flex;align-items:center;gap:0.4rem;font-size:0.86rem;color:var(--gl);text-decoration:none;font-weight:500;transition:color .18s;}
+.hl:hover{color:var(--m);}
+.hl svg{flex-shrink:0;}
+
+/* hero card */
+.hcard{background:var(--w);border-radius:14px;border:1px solid var(--gll);padding:1.8rem 1.6rem;box-shadow:0 8px 40px rgba(0,0,0,.08);margin-top:1.5rem;}
+.hcs{display:flex;align-items:center;gap:0.4rem;font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gl);margin-bottom:1.3rem;}
+.dg{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.2);animation:pulse 2s infinite;}
+.srow{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--gll);border-radius:9px;overflow:hidden;margin-bottom:1.4rem;}
+.st{padding:1rem 0.5rem;text-align:center;border-right:1px solid var(--gll);}
+.st:last-child{border-right:none;}
+.st:first-child{background:var(--mt);}
+.stn{display:block;font-family:var(--fh);font-size:1.9rem;font-weight:700;line-height:1;color:var(--m);}
+.st:nth-child(2) .stn{color:var(--bm);}
+.st:nth-child(3) .stn{color:var(--g);}
+.stl{display:block;font-size:0.6rem;font-weight:700;color:var(--gl);margin-top:0.2rem;text-transform:uppercase;letter-spacing:0.07em;}
+.skw{display:flex;flex-direction:column;}
+.skr{display:flex;justify-content:space-between;align-items:center;padding:0.5rem 0;border-bottom:1px solid var(--gbg);font-size:0.86rem;}
+.skr:last-child{border-bottom:none;}
+.skn{color:var(--dk2);font-weight:500;}
+.skt{font-size:0.64rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:0.16rem 0.55rem;border-radius:4px;}
+.skt.b{background:var(--bll);color:var(--bm);border:1px solid #bfdbfe;}
+.skt.r{background:var(--mt);color:var(--m);border:1px solid #fbc5cf;}
+
+/* TICKER */
+.tkbar{background:var(--bm);overflow:hidden;padding:0.65rem 0;}
+.tkw{display:flex;white-space:nowrap;animation:tick 36s linear infinite;}
+.tki{font-size:0.68rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,.32);padding:0 1.8rem;flex-shrink:0;}
+.tki em{color:#93c5fd;font-style:normal;}
+
+/* SECTIONS */
+.sec{padding:3.5rem 0;}
+.sec.alt{background:var(--off);}
+.sec.dk{background:var(--dk);}
+.wrap{max-width:1200px;margin:0 auto;padding:0 2.2rem;}
+.slbl{display:flex;align-items:center;gap:0.45rem;font-size:0.7rem;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--b);margin-bottom:0.55rem;}
+.slbl::before{content:'';width:14px;height:2px;background:var(--b);border-radius:2px;}
+.slbl.r{color:var(--m);}.slbl.r::before{background:var(--m);}
+.slbl.wt{color:#93c5fd;}.slbl.wt::before{background:#93c5fd;}
+h2.sh{font-family:var(--fh);font-size:clamp(1.8rem,2.6vw,2.4rem);font-weight:700;line-height:1.18;color:var(--dk);margin-bottom:0.7rem;}
+h2.sh.wt{color:#fff;}
+.slead{font-size:0.98rem;color:var(--g);max-width:520px;line-height:1.7;margin-bottom:2.5rem;}
+.slead.wt{color:rgba(255,255,255,.38);}
+
+/* SERVICES */
+.svgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--gll);border-radius:12px;overflow:hidden;}
+.sv{background:var(--w);padding:1.9rem 1.7rem;position:relative;transition:background .2s;}
+.sv:hover{background:var(--bll);}
+.sv::after{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--m);transition:height .26s;}
+.sv:hover::after{height:100%;}
+.svn{font-size:0.62rem;font-weight:700;letter-spacing:.1em;color:var(--gl);margin-bottom:0.8rem;}
+.svi{font-size:1.4rem;display:block;margin-bottom:0.65rem;}
+.svt{font-family:var(--fh);font-size:1.02rem;font-weight:600;color:var(--dk);margin-bottom:0.45rem;line-height:1.3;}
+.svb{font-size:0.86rem;color:var(--g);line-height:1.65;}
+
+/* engage */
+.egrid{display:grid;grid-template-columns:1fr 340px;gap:3.5rem;margin-top:3.5rem;align-items:stretch;}
+.slist{border-top:1px solid var(--gll);}
+.step{display:flex;gap:1.1rem;padding:1.2rem 0;border-bottom:1px solid var(--gll);transition:padding-left .2s;}
+.step:hover{padding-left:0.4rem;}
+.stepn{font-size:0.7rem;font-weight:700;color:var(--m);padding-top:0.1rem;flex-shrink:0;font-family:var(--fh);}
+.step h4{font-size:0.94rem;font-weight:600;color:var(--dk);margin-bottom:0.25rem;}
+.step p{font-size:0.84rem;color:var(--g);line-height:1.62;}
+.easide{background:var(--dk);border-radius:12px;padding:2.2rem 1.8rem;color:#fff;}
+.eaq{font-family:var(--fh);font-size:1rem;line-height:1.62;font-style:italic;color:rgba(255,255,255,.82);margin-bottom:1.3rem;}
+.eac{font-size:0.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bl);}
+.easec{margin-top:1.4rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.07);display:flex;flex-direction:column;gap:0.5rem;}
+.eas{font-size:0.84rem;color:rgba(255,255,255,.4);display:flex;align-items:center;gap:0.5rem;}
+.eas::before{content:'→';color:var(--bl);font-size:0.72rem;flex-shrink:0;}
+
+/* AI stack */
+.airow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-bottom:2rem;}
+.aic{background:var(--w);border:1px solid var(--gll);border-radius:10px;padding:1.5rem 1.3rem;transition:all .2s;}
+.aic:hover{border-color:var(--b);box-shadow:0 4px 18px rgba(59,130,246,.1);}
+.aico{font-size:1.3rem;margin-bottom:0.6rem;display:block;}
+.aic h4{font-size:0.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bm);margin-bottom:0.45rem;}
+.aic p{font-size:0.82rem;color:var(--g);line-height:1.62;}
+.ttags{display:flex;flex-wrap:wrap;gap:0.4rem;}
+.tt{font-size:0.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:var(--bll);color:var(--bm);padding:0.28rem 0.8rem;border-radius:5px;border:1px solid #bfdbfe;}
+
+/* JOURNEY */
+#journey{background:var(--dk);}
+.tl{position:relative;}
+.tlrail{position:absolute;left:86px;top:0;bottom:0;width:1px;background:rgba(255,255,255,.07);}
+.tli{display:flex;position:relative;}
+.tlm{width:86px;flex-shrink:0;text-align:right;padding-right:1.6rem;padding-top:1.4rem;}
+.tly{font-size:0.62rem;font-weight:700;letter-spacing:.1em;color:var(--bl);text-transform:uppercase;display:block;}
+.tlb{flex:1;padding-left:2.2rem;padding-bottom:2.2rem;position:relative;}
+.tlb::before{content:'';position:absolute;left:-4px;top:1.4rem;width:8px;height:8px;border-radius:50%;background:var(--m);border:2px solid var(--dk);box-shadow:0 0 0 3px rgba(123,29,45,.35);z-index:1;}
+.tli:last-child .tlb::before{background:var(--bl);box-shadow:0 0 0 3px rgba(96,165,250,.4);}
+.tlcard{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:10px;padding:1.4rem 1.6rem;transition:all .2s;}
+.tlcard:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.13);}
+.tlsec{font-size:0.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#f9a8b4;margin-bottom:0.35rem;}
+.tlt{font-family:var(--fh);font-size:1.04rem;font-weight:600;color:#fff;margin-bottom:0.4rem;line-height:1.3;}
+.tld{font-size:0.86rem;color:rgba(255,255,255,.42);line-height:1.65;}
+.tlpills{display:flex;flex-wrap:wrap;gap:0.3rem;margin-top:0.8rem;}
+.tlp{font-size:0.6rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:0.16rem 0.55rem;border-radius:4px;border:1px solid rgba(255,255,255,.09);color:rgba(255,255,255,.28);}
+.nowtag{display:inline-flex;align-items:center;gap:0.38rem;font-size:0.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(96,165,250,.1);border:1px solid rgba(96,165,250,.28);color:var(--bl);padding:0.18rem 0.65rem;border-radius:4px;margin-bottom:0.45rem;}
+.nowtag::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--bl);animation:pulse 2s infinite;}
+.tli:last-child .tlcard{background:rgba(59,130,246,.06);border-color:rgba(59,130,246,.18);}
+.tli:last-child .tlsec{color:var(--bl);}
+
+/* BLOG */
+.bgrid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;}
+.bc{background:var(--w);border:1px solid var(--gll);border-radius:12px;padding:1.7rem;transition:all .2s;}
+.bc:hover{box-shadow:0 6px 24px rgba(0,0,0,.07);transform:translateY(-2px);}
+.btag{font-size:0.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--bm);margin-bottom:0.7rem;display:block;}
+.bttl{font-family:var(--fh);font-size:1rem;font-weight:600;color:var(--dk);line-height:1.35;margin-bottom:0.55rem;}
+.bex{font-size:0.84rem;color:var(--g);line-height:1.65;margin-bottom:1.1rem;}
+.bmeta{font-size:0.74rem;color:var(--gl);font-weight:500;display:flex;align-items:center;gap:0.4rem;}
+.bmeta::before{content:'→';color:var(--m);}
+.bcta{margin-top:2.2rem;padding:1.6rem 1.8rem;background:var(--w);border:1px solid var(--gll);border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:2rem;}
+.bcta p{font-size:0.94rem;color:var(--g);}
+.bcta strong{color:var(--dk);}
+
+/* PIPELINE */
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+.vc{background:var(--w);border:1px solid var(--gll);border-radius:12px;padding:1.8rem 1.6rem;position:relative;overflow:hidden;transition:all .2s;}
+.vc::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--m);transform:scaleX(0);transform-origin:left;transition:transform .28s;}
+.vc:hover::before{transform:scaleX(1);}
+.vc:hover{box-shadow:0 6px 26px rgba(0,0,0,.07);transform:translateY(-2px);}
+.vct{font-size:0.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--bm);margin-bottom:0.7rem;display:block;}
+.vcn{font-family:var(--fh);font-size:1.5rem;font-weight:700;color:var(--dk);margin-bottom:0.12rem;}
+.vcd{font-size:0.74rem;color:var(--gl);font-weight:600;margin-bottom:0.7rem;letter-spacing:.02em;}
+.vcp{font-size:0.86rem;color:var(--g);line-height:1.68;}
+.vcb{display:inline-flex;align-items:center;gap:0.3rem;font-size:0.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:0.18rem 0.65rem;border-radius:4px;margin-top:1.1rem;}
+.vcb.def{border:1px solid var(--gll);color:var(--gl);background:var(--gbg);}
+.vcb.live{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;}
+.vcb.live::before{content:'●';color:#22c55e;font-size:0.48rem;}
+.vcb.bld{background:var(--bll);border:1px solid #bfdbfe;color:var(--bm);}
+.vc.main{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.1fr;gap:2.5rem;align-items:center;}
+.vc.main::before{background:linear-gradient(90deg,var(--m),var(--bm));}
+.wpanel{margin-top:2.2rem;background:var(--bll);border-radius:12px;padding:2.2rem;border:1px solid #bfdbfe;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;}
+.wi h4{font-family:var(--fh);font-size:0.96rem;font-weight:600;color:var(--bm);margin-bottom:0.4rem;}
+.wi p{font-size:0.84rem;color:var(--dk2);line-height:1.62;}
+
+/* CONTACT */
+.clo{display:grid;grid-template-columns:1fr 340px;gap:4.5rem;align-items:stretch;}
+.cleft>p{font-size:1rem;color:var(--dk2);line-height:1.75;margin-bottom:1.8rem;}
+.citems{display:flex;flex-direction:column;gap:0.8rem;}
+.ci{display:flex;align-items:center;gap:0.9rem;padding:1rem 1.3rem;border-radius:10px;background:var(--off);border:1px solid var(--gll);text-decoration:none;color:var(--dk);transition:all .18s;}
+.ci:hover{border-color:var(--m);background:var(--mt);}
+.cico{color:var(--m);font-size:1rem;width:1.4rem;text-align:center;flex-shrink:0;}
+.clbl{display:block;font-size:0.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gl);}
+.cval{font-size:0.92rem;color:var(--dk);font-weight:600;}
+.ccard{background:var(--m);border-radius:14px;padding:2.5rem 2rem;color:#fff;}
+.ccttl{font-family:var(--fh);font-size:1.4rem;font-weight:700;margin-bottom:0.9rem;}
+.ccb{font-size:0.92rem;color:rgba(255,255,255,.62);line-height:1.72;margin-bottom:1.6rem;}
+.ccl{display:flex;flex-direction:column;gap:0.55rem;margin-bottom:1.8rem;}
+.cci{display:flex;align-items:flex-start;gap:0.55rem;font-size:0.88rem;color:rgba(255,255,255,.68);font-weight:500;}
+.cci::before{content:'✓';color:rgba(255,255,255,.42);flex-shrink:0;}
+.ccbtn{display:block;background:#fff;color:var(--m);padding:0.82rem 2rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:0.94rem;text-align:center;transition:all .18s;box-shadow:0 3px 12px rgba(0,0,0,.14);}
+.ccbtn:hover{transform:translateY(-1px);}
+
+/* FOOTER */
+footer{background:var(--dk2);color:#fff;padding:3rem 0 0;}
+.fi{max-width:1200px;margin:0 auto;padding:0 2.2rem 2.8rem;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:4rem;}
+.fblogo{display:flex;align-items:center;gap:0.65rem;margin-bottom:0.6rem;}
+.fbdot{width:34px;height:34px;border-radius:8px;background:var(--m);display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:1rem;font-weight:700;color:#fff;flex-shrink:0;}
+.fbn{font-family:var(--fh);font-size:1rem;font-weight:700;}
+.fbt{font-size:0.82rem;color:var(--gl);margin-bottom:1.1rem;line-height:1.5;}
+.fbco{font-size:0.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#f9a8b4;}
+.fc h5{font-size:0.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gl);margin-bottom:0.9rem;padding-bottom:0.55rem;border-bottom:1px solid rgba(255,255,255,.07);}
+.fc a{display:block;color:var(--gl);text-decoration:none;font-size:0.88rem;margin-bottom:0.45rem;transition:color .18s;}
+.fc a:hover{color:var(--bl);}
+.fbar{border-top:1px solid rgba(255,255,255,.07);max-width:1200px;margin:0 auto;padding:1rem 2.2rem;display:flex;justify-content:space-between;align-items:center;}
+.fbar p{font-size:0.72rem;color:rgba(255,255,255,.18);}
+
+/* ANIMATIONS */
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.3;}}
+@keyframes tick{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+@keyframes rise{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+.rv{opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s;}
+.rv.on{opacity:1;transform:none;}
+/* Safety: after CSS animation completes, ensure visibility */
+@media (prefers-reduced-motion: reduce){.rv,.hleft>*,.hcard{opacity:1!important;transform:none!important;animation:none!important;}}
+.rv.d1{transition-delay:.06s;}.rv.d2{transition-delay:.12s;}.rv.d3{transition-delay:.18s;}
+.hleft>*{opacity:0;animation:rise .5s forwards;}
+.hleft>*:nth-child(1){animation-delay:.05s;}
+.hleft>*:nth-child(2){animation-delay:.12s;}
+.hleft>*:nth-child(3){animation-delay:.19s;}
+.hleft>*:nth-child(4){animation-delay:.26s;}
+.hleft>*:nth-child(5){animation-delay:.33s;}
+.hleft>*:nth-child(6){animation-delay:.40s;}
+.hcard{opacity:0;animation:rise .5s .3s forwards;}
+
+@media(max-width:960px){
+  .nlinks{display:none;}
+  #home{grid-template-columns:1fr;padding-top:3rem;gap:2rem;}
+  .hcard{max-width:440px;margin-top:1rem;}
+  .hleft{padding-top:0.5rem;}
+  .svgrid{grid-template-columns:1fr;gap:1px;}
+  .egrid{grid-template-columns:1fr;gap:2.5rem;}
+  .airow{grid-template-columns:1fr 1fr;}
+  .vg{grid-template-columns:1fr;}
+  .vc.main{grid-template-columns:1fr;}
+  .wpanel{grid-template-columns:1fr;}
+  .bgrid{grid-template-columns:1fr;}
+  .clo{grid-template-columns:1fr;gap:2rem;}
+  .fi{grid-template-columns:1fr;gap:2rem;}
+  .fbar{flex-direction:column;gap:.3rem;text-align:center;}
+  .bcta{flex-direction:column;gap:1rem;}
+  .tlrail{left:68px;}.tlm{width:68px;padding-right:1.3rem;}.tlb{padding-left:1.8rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nw">
+    <a href="#home" class="nbrand">
+      <div class="nbox">H</div>
+      <div>
+        <span class="nname">Hari</span>
+        <span class="nsub">Fractional CTO &amp; CPTO · hari@dhruvia.ai</span>
+      </div>
+    </a>
+    <ul class="nlinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#pipeline">Idea Pipeline</a></li>
+      <li><a href="#contact" class="ncta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hw">
+<section id="home">
+  <div class="hleft">
+    <div class="hkick">Available · Chennai, India · Global</div>
+    <h1 class="hname">Hari
+      <span class="hfull">(Hariharasudhan Dhakshinamoorthy)</span>
+    </h1>
+    <div class="hpills">
+      <span class="hp r">Fractional CTO</span>
+      <span class="hp r">Fractional CPTO</span>
+      <span class="hp b">Enterprise AI Architect</span>
+      <span class="hp b">Platform &amp; Product Leader</span>
+    </div>
+    <p class="hbio"><strong>25 years building platforms that operate at the edge of failure — and don't.</strong> Deep experience across global travel &amp; transportation systems, fintech, BFSI, media, and enterprise transformation. I've led engineering organisations, shipped AI-native products, closed $3M+ RFPs, and advised CXOs across industries. As a <strong>Fractional CTO or CPTO</strong>, I bring executive-level technical and product leadership to your team — without the full-time overhead.</p>
+    <div class="hbtns">
+      <a href="#contact" class="btnm">Work With Me →</a>
+      <a href="#journey" class="btng">See the Journey</a>
+    </div>
+    <div class="hlinks">
+      <a href="mailto:hari@dhruvia.ai" class="hl">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        hari@dhruvia.ai
+      </a>
+      <a href="https://www.linkedin.com/in/hariharasudhand/" target="_blank" class="hl">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7H10V9h4v1.5A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://dhruvia.com" target="_blank" class="hl">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        dhruvia.com
+      </a>
+    </div>
+  </div>
+
+  <div>
+    <div class="hcard">
+      <div class="hcs"><div class="dg"></div>Open to Engagements</div>
+      <div class="srow">
+        <div class="st"><span class="stn">25+</span><span class="stl">Years</span></div>
+        <div class="st"><span class="stn">8+</span><span class="stl">Domains</span></div>
+        <div class="st"><span class="stn">$3M+</span><span class="stl">RFPs Won</span></div>
+      </div>
+      <div class="skw">
+        <div class="skr"><span class="skn">Platform Architecture</span><span class="skt b">Expert</span></div>
+        <div class="skr"><span class="skn">LLM / RAG / Agentic AI</span><span class="skt b">Expert</span></div>
+        <div class="skr"><span class="skn">Fractional CTO / CPTO</span><span class="skt r">Active</span></div>
+        <div class="skr"><span class="skn">Product &amp; Engineering Strategy</span><span class="skt b">Expert</span></div>
+        <div class="skr"><span class="skn">Technical Due Diligence</span><span class="skt b">Expert</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- TICKER -->
+<div class="tkbar"><div class="tkw">
+  <span class="tki">Fractional CTO <em>◆</em></span><span class="tki">Fractional CPTO <em>◆</em></span><span class="tki">Enterprise AI Architecture <em>◆</em></span><span class="tki">LLM · RAG · Agentic AI <em>◆</em></span><span class="tki">Platform Modernization <em>◆</em></span><span class="tki">Travel &amp; Transportation Tech <em>◆</em></span><span class="tki">Fintech &amp; BFSI <em>◆</em></span><span class="tki">OpenAI · Anthropic · Gemini <em>◆</em></span><span class="tki">Technical Due Diligence <em>◆</em></span><span class="tki">Engineering Leadership <em>◆</em></span><span class="tki">Azure · GCP · AWS <em>◆</em></span><span class="tki">LangChain · LangGraph · CrewAI <em>◆</em></span><span class="tki">Fractional CTO <em>◆</em></span><span class="tki">Fractional CPTO <em>◆</em></span><span class="tki">Enterprise AI Architecture <em>◆</em></span><span class="tki">LLM · RAG · Agentic AI <em>◆</em></span><span class="tki">Platform Modernization <em>◆</em></span><span class="tki">Travel &amp; Transportation Tech <em>◆</em></span><span class="tki">Fintech &amp; BFSI <em>◆</em></span><span class="tki">OpenAI · Anthropic · Gemini <em>◆</em></span><span class="tki">Technical Due Diligence <em>◆</em></span><span class="tki">Engineering Leadership <em>◆</em></span><span class="tki">Azure · GCP · AWS <em>◆</em></span><span class="tki">LangChain · LangGraph · CrewAI <em>◆</em></span>
+</div></div>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+<div class="wrap">
+  <div class="slbl r rv">Services</div>
+  <h2 class="sh rv d1">Where I Engage</h2>
+  <p class="slead rv d2">Six focused engagement areas. Outcome-driven. Hands-on. Accountable from day one.</p>
+  <div class="svgrid">
+    <div class="sv rv"><div class="svn">01</div><span class="svi">⚡</span><h3 class="svt">Technology Strategy &amp; Roadmap</h3><p class="svb">Board-ready technology roadmaps that engineers can execute. Define where you go and exactly how to get there without breaking what works.</p></div>
+    <div class="sv rv d1"><div class="svn">02</div><span class="svi">🏗</span><h3 class="svt">Platform Architecture &amp; Scalability</h3><p class="svb">Distributed systems, API ecosystems, real-time operational platforms. Built for resilience, not just functionality.</p></div>
+    <div class="sv rv d2"><div class="svn">03</div><span class="svi">🤖</span><h3 class="svt">AI Adoption &amp; Production Implementation</h3><p class="svb">LLMs, RAG, and agentic workflows that go to production. Not demos. Measurable outcomes using OpenAI, Anthropic, and Gemini stacks.</p></div>
+    <div class="sv rv d1"><div class="svn">04</div><span class="svi">🎯</span><h3 class="svt">Product-Centric Technical Leadership (CPTO)</h3><p class="svb">When product and engineering must move as one. I bridge the gap — owning both the roadmap and the architecture, so strategy and execution are never out of sync.</p></div>
+    <div class="sv rv d2"><div class="svn">05</div><span class="svi">🔍</span><h3 class="svt">Technical Due Diligence &amp; Audits</h3><p class="svb">Acquisitions, vendor selection, architecture audits. An honest read on technical risk and capability before you commit capital.</p></div>
+    <div class="sv rv d3"><div class="svn">06</div><span class="svi">🔗</span><h3 class="svt">Legacy Modernisation &amp; Cloud Migration</h3><p class="svb">Legacy to cloud. Monolith to services. Minimum disruption, clean handover, your team fully owns what we built.</p></div>
+  </div>
+
+  <div class="egrid">
+    <div>
+      <h3 style="font-family:var(--fh);font-size:1.45rem;font-weight:700;color:var(--dk);margin-bottom:0.35rem;" class="rv">How an Engagement Works</h3>
+      <p style="font-size:0.88rem;color:var(--g);margin-bottom:1.3rem;" class="rv d1">Structured from day one. No surprises on scope or cost.</p>
+      <div class="slist">
+        <div class="step rv"><span class="stepn">01</span><div><h4>Discovery</h4><p>Real problems, not symptoms. Business context, technical landscape, team capability.</p></div></div>
+        <div class="step rv d1"><span class="stepn">02</span><div><h4>Architecture &amp; Strategy</h4><p>What to build, what to cut, in what order. Maximum impact, minimum disruption.</p></div></div>
+        <div class="step rv d2"><span class="stepn">03</span><div><h4>Execution</h4><p>Alongside your team, not above it. Architecture, code review, delivery oversight.</p></div></div>
+        <div class="step rv d3"><span class="stepn">04</span><div><h4>Handover</h4><p>Your team owns what we built. Documentation, mentoring, and knowledge transfer baked in.</p></div></div>
+      </div>
+    </div>
+    <div class="easide rv d2">
+      <p class="eaq">"I don't just advise. I stay until it's done — and done right."</p>
+      <span class="eac">— Hari, Fractional CTO &amp; CPTO</span>
+      <div class="easec">
+        <div class="eas">Travel &amp; Transportation Technology</div>
+        <div class="eas">Fintech &amp; BFSI</div>
+        <div class="eas">AI-Native Product Development</div>
+        <div class="eas">Media, Education &amp; EdTech</div>
+        <div class="eas">E-Commerce &amp; Consumer Tech</div>
+        <div class="eas">Enterprise &amp; Government Systems</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:3.5rem;">
+    <h3 style="font-family:var(--fh);font-size:1.45rem;font-weight:700;color:var(--dk);margin-bottom:0.4rem;" class="rv">AI &amp; Modern Stack</h3>
+    <p style="font-size:0.88rem;color:var(--g);margin-bottom:1.8rem;" class="rv d1">Hands-on — not just advisory. I design and build these systems into production.</p>
+    <div class="airow">
+      <div class="aic rv"><span class="aico">🔮</span><h4>LLM Platforms</h4><p>OpenAI, Anthropic Claude, Gemini. Production prompt engineering and multi-model pipelines.</p></div>
+      <div class="aic rv d1"><span class="aico">🗄</span><h4>RAG Systems</h4><p>Vector databases (Pinecone, pgvector, Neo4j), embedding pipelines, hybrid search at scale.</p></div>
+      <div class="aic rv d2"><span class="aico">🤖</span><h4>Agentic AI</h4><p>LangChain, LangGraph, CrewAI. Multi-agent orchestration and autonomous workflow design.</p></div>
+      <div class="aic rv d3"><span class="aico">☁️</span><h4>MLOps &amp; Cloud</h4><p>Azure AI, GCP Vertex. Model deployment, monitoring, pipeline automation.</p></div>
+    </div>
+    <div class="ttags rv">
+      <span class="tt">OpenAI</span><span class="tt">Anthropic</span><span class="tt">Gemini</span><span class="tt">LangChain</span><span class="tt">LangGraph</span><span class="tt">CrewAI</span><span class="tt">Pinecone</span><span class="tt">pgvector</span><span class="tt">Neo4j</span><span class="tt">Azure AI</span><span class="tt">GCP Vertex</span><span class="tt">Python</span><span class="tt">FastAPI</span><span class="tt">Docker</span><span class="tt">Kubernetes</span>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- JOURNEY -->
+<section class="sec" id="journey" style="background:var(--dk);">
+<div class="wrap">
+  <div class="slbl wt rv">Career &amp; Consulting Journey</div>
+  <h2 class="sh wt rv d1">2000 — Present</h2>
+  <p class="slead wt rv d2">From enterprise service bus platforms at Apigee's early days, through global travel &amp; transportation systems, to AI-native platforms today — 25 years of depth across domains that matter.</p>
+  <div class="tl">
+    <div class="tlrail"></div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">2000–17</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="tlsec">Global Enterprise · Travel · BFSI · Government</div>
+        <div class="tlt">17 Years — Architect &amp; Engineering Leader</div>
+        <div class="tld">Progressive career from full-stack developer to Principal Architect. Key engagements: <strong style="color:rgba(255,255,255,.7);">SITA.aero</strong> (Weight &amp; Balance, Departure Control, Internet Booking Engines), <strong style="color:rgba(255,255,255,.7);">Travelport UAPI</strong> (unified global travel API — Galileo, Apollo, Worldspan), <strong style="color:rgba(255,255,255,.7);">eBay</strong> (SOA Framework Team, California), <strong style="color:rgba(255,255,255,.7);">UIDAI / Aadhaar</strong> (India's national identity infrastructure), <strong style="color:rgba(255,255,255,.7);">Sonoa Networks / Apigee</strong> (now Google — early API gateway &amp; SOA platform).</div>
+        <div class="tlpills"><span class="tlp">SITA.aero</span><span class="tlp">Travelport</span><span class="tlp">eBay</span><span class="tlp">UIDAI/Aadhaar</span><span class="tlp">Apigee</span><span class="tlp">SOA · API</span></div>
+      </div></div>
+    </div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">2017–19</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="tlsec">Travel &amp; Transportation Technology</div>
+        <div class="tlt">Principal Architect / Head of CoE — SITA.aero</div>
+        <div class="tld">Owned enterprise architecture for mission-critical travel &amp; transportation systems. Led monolith → microservices &amp; API-first transformation for SITA OnAir, NDC, and AviationProducts. Delivered containerised platforms on OpenShift. Managed 50+ engineers across India, Europe, and the US. Led API Management platform evaluations (Apigee, Red Hat, IBM, Oracle) influencing enterprise-wide governance strategy.</div>
+        <div class="tlpills"><span class="tlp">Aviation IT</span><span class="tlp">Microservices</span><span class="tlp">API-First</span><span class="tlp">OpenShift</span><span class="tlp">50+ Team</span></div>
+      </div></div>
+    </div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">2019–21</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="tlsec">Enterprise · Fintech · BFSI · IT Services</div>
+        <div class="tlt">Head of Engineering / Chief Architect — Multiple Engagements</div>
+        <div class="tld">Digital transformation across Fintech, BFSI, EdTech, and Travel. Key engagements: <strong style="color:rgba(255,255,255,.7);">Vymo</strong> (Sales Acceleration Platform — architecture &amp; CI/CD maturity), <strong style="color:rgba(255,255,255,.7);">IATA Cargo System</strong> (legacy-to-modern enterprise architecture, 50+ person delivery team), <strong style="color:rgba(255,255,255,.7);">Metaz</strong> (25+ engineer team, microservices platform for Muthoot, HDFC, SBI). Improved engineering velocity ~40%. Closed multiple RFPs $500K–$3M across travel, EdTech, and BFSI.</div>
+        <div class="tlpills"><span class="tlp">Vymo</span><span class="tlp">IATA Cargo</span><span class="tlp">Metaz</span><span class="tlp">HDFC · SBI</span><span class="tlp">Architecture Leadership</span></div>
+      </div></div>
+    </div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">2021–22</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="tlsec">Fintech · CTO Advisory · Saudi Arabia</div>
+        <div class="tlt">Consultant CTO — Raqamyah (Fintech)</div>
+        <div class="tld">Fractional CTO for Raqamyah — defined end-to-end cloud-native architecture and technology roadmap; established engineering best practices, DevOps strategy, and team structure on Bluvault and Detasad Cloud. Stack: Java, Python, Node.js, React, Microservices. Guided from architecture through to production launch.</div>
+        <div class="tlpills"><span class="tlp">Fractional CTO</span><span class="tlp">Cloud-Native</span><span class="tlp">DevOps</span><span class="tlp">Team Building</span><span class="tlp">Saudi Arabia</span></div>
+      </div></div>
+    </div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">2022</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="tlsec">RPA · Education · Middle East</div>
+        <div class="tlt">RPA Automation — Multi-Campus School Chain</div>
+        <div class="tld">Designed and delivered RPA across a multi-campus school chain in the Middle East — admin workflows, student management, fee processing, and back-office automation for measurable cost and efficiency gains.</div>
+        <div class="tlpills"><span class="tlp">RPA</span><span class="tlp">Process Automation</span><span class="tlp">EdTech Ops</span><span class="tlp">Middle East</span></div>
+      </div></div>
+    </div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">2023</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="tlsec">Sales Intelligence · Garment Industry</div>
+        <div class="tlt">AI Sales &amp; RFP Platform — Garment Manufacturer</div>
+        <div class="tld">AI-driven system for quotation and RFP generation — cut quote turnaround time, improved pricing accuracy, enabled the sales team to close faster with less effort and higher win rates.</div>
+        <div class="tlpills"><span class="tlp">AI Sales Tools</span><span class="tlp">RFP Automation</span><span class="tlp">Quotation AI</span></div>
+      </div></div>
+    </div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">2023–24</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="tlsec">CRM · AI · Fintech</div>
+        <div class="tlt">AI-Driven CRM Sales Acceleration — Fintech</div>
+        <div class="tld">Architected an AI-native CRM — intelligent lead scoring, automated follow-up orchestration, pipeline forecasting, conversational AI assistance. Full LLM and agentic workflow stack to accelerate revenue cycles end-to-end.</div>
+        <div class="tlpills"><span class="tlp">CRM Platform</span><span class="tlp">LLM</span><span class="tlp">Fintech</span><span class="tlp">Agentic Workflows</span></div>
+      </div></div>
+    </div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">2024</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="tlsec">AI-Native · Multi-Vertical</div>
+        <div class="tlt">AI-Native Platforms — Media, Education &amp; Travel</div>
+        <div class="tld">Three simultaneous AI-native builds: intelligent content systems for media, personalised learning for education, smart recommendation &amp; ops for travel. Full LLM, RAG, and agentic stack across all three. LLM-based chatbots for educational institutions using institutional content for lead generation and engagement.</div>
+        <div class="tlpills"><span class="tlp">LLM</span><span class="tlp">RAG</span><span class="tlp">Media</span><span class="tlp">Education</span><span class="tlp">Travel</span></div>
+      </div></div>
+    </div>
+
+    <div class="tli">
+      <div class="tlm"><span class="tly">Now</span></div>
+      <div class="tlb"><div class="tlcard">
+        <div class="nowtag">Active</div>
+        <div class="tlsec">Media · AI-Native Platform</div>
+        <div class="tlt">AI-Native Media Platform Architecture</div>
+        <div class="tld">Content intelligence, editorial automation, audience insights, and LLM-powered workflows that transform how media teams create, distribute, and monetise content. Building for the next generation of AI-first media operations.</div>
+        <div class="tlpills"><span class="tlp">AI-Native Media</span><span class="tlp">LLM Pipelines</span><span class="tlp">Editorial AI</span><span class="tlp">Content Intelligence</span></div>
+      </div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- BLOG -->
+<section class="sec alt" id="blog">
+<div class="wrap">
+  <div class="slbl rv">Writing</div>
+  <h2 class="sh rv d1">Perspectives on AI, Platforms &amp; Leadership</h2>
+  <p class="slead rv d2">Straight thinking on what's working and what organisations need to make smart technology decisions.</p>
+  <div class="bgrid">
+    <div class="bc rv" style="border-top:3px solid var(--m);">
+      <span class="btag" style="color:var(--m);">Fractional CTO · Featured</span>
+      <h3 class="bttl">What a Fractional CTO Actually Does — And Why It Fits Right Now</h3>
+      <p class="bex">Companies assume they need a full-time CTO. Often they don't. What they need is someone who has done it before — who can walk in, read the situation quickly, and make things move. That's the fractional model.</p>
+      <div style="background:var(--bll);border-radius:8px;padding:1rem 1.1rem;margin-bottom:1rem;border:1px solid #bfdbfe;">
+        <p style="font-size:0.74rem;font-weight:700;color:var(--bm);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.45rem;">What it actually is</p>
+        <p style="font-size:0.84rem;color:var(--dk2);line-height:1.65;">An experienced technical leader who takes ownership — not just advises. Sets direction, makes architecture decisions, leads teams, and stays accountable for outcomes. The engagement is part-time. The commitment is not.</p>
+      </div>
+      <div style="background:var(--mt);border-radius:8px;padding:1rem 1.1rem;margin-bottom:1rem;border:1px solid #fbc5cf;">
+        <p style="font-size:0.74rem;font-weight:700;color:var(--m);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.45rem;">What it is not</p>
+        <p style="font-size:0.84rem;color:var(--dk2);line-height:1.65;">Not a consultant who delivers a slide deck and leaves. Not a part-time employee who attends standups. Not someone who gives recommendations without responsibility for what happens next.</p>
+      </div>
+      <div style="margin-bottom:1rem;">
+        <p style="font-size:0.74rem;font-weight:700;color:var(--g);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.45rem;">When it's the right fit</p>
+        <ul style="font-size:0.84rem;color:var(--g);line-height:1.82;padding-left:1.1rem;">
+          <li>Seed to Series B — strong product, no senior tech leader yet</li>
+          <li>Post-investment — architecture or AI transformation mandate</li>
+          <li>Scale-up — CTO needs a battle-tested thought partner</li>
+          <li>Enterprise — specific platform initiative that needs owned delivery</li>
+          <li>Transition — bridge between a departing CTO and the next hire</li>
+        </ul>
+      </div>
+      <div style="font-size:0.82rem;font-style:italic;color:var(--g);border-left:3px solid var(--m);padding-left:0.9rem;margin-bottom:1rem;line-height:1.65;">"The most common mistake: hiring advisory without accountability. A Fractional CTO who isn't embedded and responsible for outcomes is just a consultant with a better title."</div>
+      <p style="font-size:0.8rem;color:var(--gl);font-weight:600;margin-bottom:0.3rem;text-transform:uppercase;letter-spacing:0.06em;font-size:0.68rem;">Why I'm the right fit</p>
+      <p style="font-size:0.84rem;color:var(--g);line-height:1.65;margin-bottom:1rem;">25 years across global travel &amp; transportation systems, fintech, BFSI, AI-native platforms. Led teams of 50+, closed $3M+ in RFPs, owned product &amp; engineering simultaneously — in industries where failure isn't an option.</p>
+      <div class="bmeta">Full article coming on Ghost</div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:1.2rem;">
+      <div class="bc rv d1">
+        <span class="btag">AI Strategy</span>
+        <h3 class="bttl">Why Most Enterprise AI Projects Fail Before They Start</h3>
+        <p class="bex">The gap between AI demos and production AI is wider than most organisations expect. It's not a model problem — it's a system, ownership, and integration problem. Here's what separates the ones that ship from those that don't.</p>
+        <div style="font-size:0.82rem;font-style:italic;color:var(--g);border-left:3px solid var(--b);padding-left:0.9rem;margin-bottom:1rem;line-height:1.65;">"Most companies are buying AI demos, not AI capabilities. The demo works. The production system doesn't — because no one owns the gap between them."</div>
+        <div class="bmeta">Coming soon</div>
+      </div>
+      <div class="bc rv d2">
+        <span class="btag">Engineering Leadership</span>
+        <h3 class="bttl">Building an Engineering Team That Doesn't Need You to Survive</h3>
+        <p class="bex">The best thing a technical leader can do is make themselves unnecessary. How to build teams with real ownership, genuine autonomy, and delivery standards that hold without micromanagement.</p>
+        <div style="font-size:0.82rem;font-style:italic;color:var(--g);border-left:3px solid var(--b);padding-left:0.9rem;margin-bottom:1rem;line-height:1.65;">"I've scaled teams from 5 to 100 engineers. Every time, the question is the same: are you building a team, or building a dependency on yourself?"</div>
+        <div class="bmeta">Coming soon</div>
+      </div>
+    </div>
+  </div>
+  <div class="bcta rv">
+    <p><strong>Blog launching on Ghost.</strong> Subscribe to be notified when the first post goes live. No noise — only signal.</p>
+    <a href="mailto:hari@dhruvia.ai?subject=Subscribe to Blog" class="btnm">Notify Me →</a>
+  </div>
+</div>
+</section>
+
+<!-- IDEA PIPELINE -->
+<section class="sec" id="pipeline">
+<div class="wrap">
+  <div class="slbl rv">Idea Pipeline</div>
+  <h2 class="sh rv d1">Dhruvia Labs &amp; What I'm Building</h2>
+  <p class="slead rv d2">Beyond consulting, I build products to solve problems I've seen firsthand. No trend-chasing — every product starts from a real, unmet need.</p>
+  <div class="vg">
+    <div class="vc main rv">
+      <div><span class="vct">Parent Company · Sole Proprietary</span><div class="vcn">Dhruvia Labs</div><div class="vcd">dhruvia.com</div><span class="vcb live">Active</span></div>
+      <div><p class="vcp" style="font-size:0.94rem;line-height:1.74;">The entity behind consulting and product ventures. Built for independent innovation — where consulting depth meets product thinking. Every product here starts from a problem I've personally seen go unsolved in the field.</p></div>
+    </div>
+    <div class="vc rv"><span class="vct">AI Platform · Independent Contractors</span><div class="vcn">Dhruvia AI</div><div class="vcd">dhruvia.ai</div><p class="vcp">AI-powered matching for independent contractors — connecting talent to the right opportunities based on skills, experience, and ambition. Not just keywords.</p><span class="vcb bld">Building</span></div>
+    <div class="vc rv d1"><span class="vct">EdTech · Personal Growth</span><div class="vcn">MyYume</div><div class="vcd">myyume.in</div><p class="vcp">Personal learning, reimagined. Structured, intentional pathways that help individuals discover and accelerate their growth beyond generic courses.</p><span class="vcb def">Ideation</span></div>
+    <div class="vc rv d2"><span class="vct">Vertical AI · Business Intelligence</span><div class="vcn">AppDarta</div><div class="vcd">appdarta.com</div><p class="vcp">Vertical AI for app positioning, product-market fit intelligence, and strategy clarity — helping organisations see where they actually stand.</p><span class="vcb def">Ideation</span></div>
+  </div>
+  <div class="wpanel rv">
+    <div class="wi"><h4>Why Independent?</h4><p>Every problem I've solved was at the intersection of business and technology. Independence lets me bring that perspective without an agency agenda.</p></div>
+    <div class="wi"><h4>Why Products?</h4><p>Consulting depth without product intuition is incomplete. Building my own products keeps me honest about what it means to actually ship and sustain something.</p></div>
+    <div class="wi"><h4>The Commitment</h4><p>No trend-chasing. If I'm building it, the problem is real and the market is ready. These come from direct experience — not research reports.</p></div>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec alt" id="contact">
+<div class="wrap">
+  <div class="clo">
+    <div class="cleft">
+      <div class="slbl r rv">Contact</div>
+      <h2 class="sh rv d1">Let's Talk About<br>Your Challenges</h2>
+      <p class="rv d2">Platform that needs modernising? AI you can't get to production? Engineering team that needs direction? Straight conversation — no sales process.</p>
+      <div class="citems">
+        <a href="mailto:hari@dhruvia.ai" class="ci rv d1"><span class="cico">✉</span><div><span class="clbl">Email</span><span class="cval">hari@dhruvia.ai</span></div></a>
+        <a href="https://www.linkedin.com/in/hariharasudhand/" target="_blank" class="ci rv d2"><span class="cico">in</span><div><span class="clbl">LinkedIn</span><span class="cval">linkedin.com/in/hariharasudhand</span></div></a>
+        <a href="https://dhruvia.com" target="_blank" class="ci rv d3"><span class="cico">◆</span><div><span class="clbl">Company</span><span class="cval">dhruvia.com — Dhruvia Labs</span></div></a>
+      </div>
+    </div>
+    <div>
+      <div class="ccard rv d2">
+        <h3 class="ccttl">Engagement Options</h3>
+        <p class="ccb">Project, retainer, or advisory — structured to fit what you actually need, not a packaged product.</p>
+        <div class="ccl">
+          <div class="cci">Fractional CTO — embedded, part-time</div>
+          <div class="cci">Fractional CPTO — product &amp; engineering unified</div>
+          <div class="cci">Project-based architecture or AI delivery</div>
+          <div class="cci">Technical due diligence &amp; audits</div>
+          <div class="cci">Advisory board or technical advisory</div>
+        </div>
+        <a href="mailto:hari@dhruvia.ai?subject=Engagement Enquiry" class="ccbtn">Start the Conversation →</a>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fi">
+    <div>
+      <div class="fblogo"><div class="fbdot">H</div><span class="fbn">Hari</span></div>
+      <div class="fbt">Fractional CTO &amp; CPTO · Enterprise AI Architect<br>Chennai, India · Available globally</div>
+      <div class="fbco">Dhruvia Labs · Sole Proprietary</div>
+    </div>
+    <div class="fc">
+      <h5>Navigate</h5>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#journey">Journey</a>
+      <a href="#blog">Blog</a>
+      <a href="#pipeline">Idea Pipeline</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="fc">
+      <h5>Connect</h5>
+      <a href="mailto:hari@dhruvia.ai">hari@dhruvia.ai</a>
+      <a href="https://www.linkedin.com/in/hariharasudhand/" target="_blank">LinkedIn ↗</a>
+      <a href="https://dhruvia.com" target="_blank">dhruvia.com ↗</a>
+      <a href="https://dhruvia.ai" target="_blank">dhruvia.ai ↗</a>
+      <a href="https://myyume.in" target="_blank">myyume.in ↗</a>
+    </div>
+  </div>
+  <div class="fbar">
+    <p>© 2025 Dhruvia Labs. All rights reserved.</p>
+    <p>hari@dhruvia.ai</p>
+  </div>
+</footer>
+
+<script>
+// Nav highlight on scroll
+const sids=['home','services','journey','blog','pipeline','contact'];
+const nls=document.querySelectorAll('.nlinks a');
+const sobs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){const id=x.target.id;nls.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+id));}});},{threshold:0.3});
+sids.forEach(s=>{const el=document.getElementById(s);if(el)sobs.observe(el);});
+
+// Scroll reveal — fire for ALL elements already in viewport + as they enter
+const revealEls = document.querySelectorAll('.rv');
+const ro = new IntersectionObserver(e=>{
+  e.forEach(x=>{ if(x.isIntersecting) x.target.classList.add('on'); });
+},{threshold:0.05, rootMargin:'0px 0px -20px 0px'});
+
+revealEls.forEach(el=>{
+  // Immediately reveal elements already visible on load
+  const rect = el.getBoundingClientRect();
+  if(rect.top < window.innerHeight && rect.bottom > 0){
+    el.classList.add('on');
+  } else {
+    ro.observe(el);
+  }
+});
+
+// Safety net: after 800ms force-reveal anything still hidden
+setTimeout(()=>{
+  document.querySelectorAll('.rv:not(.on)').forEach(el=>el.classList.add('on'));
+}, 800);
+</script>
+</body>
+</html>
