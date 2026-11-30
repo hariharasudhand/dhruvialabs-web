@@ -42,6 +42,7 @@ section.alt{background:var(--soft);border-top:1px solid var(--line);border-botto
 .hero h1 span{color:var(--brand)}
 .hero .lead{margin:22px 0 34px}
 .cta-row{display:flex;flex-wrap:wrap;gap:14px}
+#workbench{scroll-margin-top:86px}
 .facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:36px;font-size:14px;color:var(--mute)}
 .facts b{color:var(--ink);font-weight:600}
 .portrait{position:relative;justify-self:center;width:min(400px,100%)}
