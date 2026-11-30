@@ -58,8 +58,18 @@ Reservations, departure control, weight and balance, boarding passes, bag tags, 
 LLMs, RAG, agentic workflows, Java, Python, microservices, API management, AWS, GCP, OpenShift, RPA, blockchain
 
 ## AI Tools
-- [Darta](https://dhruvialabs.com/ai-tools/darta): AI governance and orchestration platform for software delivery. Teams declare domains, agents, data, policies and workflows as versioned specs, and the same specs guide design and enforce what runs. Includes the Darta framework, Dhil (AI routing), ContextOS governance, data tanks, policies and human approval gates, domain packs (finance, healthcare, legal, supply chain), agent templates (Go, Python, Rust, Spring), IDE plugins and a policy-driven AI Runtime Gateway. Adopt in full, in part, or as a blueprint. Status: early access; 1 customer engaged, 2 in pipeline.
-- Source: https://github.com/hariharasudhand/appdarta-framework
+- [Darta](https://dhruvialabs.com/ai-tools/darta): AI SDLC governance for AI coding agents. Teams declare domains, agents, data, policies and workflows as versioned specs, and the same specs guide design and enforce what runs. Includes role-based human approvals, MCP, rulebooks, BDD and ontology-aligned requirements, auto-generated plans, domain packs (finance, healthcare, legal, supply chain), OPEA-compliant agent templates on any agentic framework (LangChain, LangGraph, CrewAI, AutoGen, LlamaIndex, Semantic Kernel, Akka, Spring AI; in Go, Python, Rust, Java and TypeScript), IDE plugins and a policy-driven AI Runtime Gateway. Status: early access; 1 customer engaged, 2 in pipeline.
+- Buying model: enterprise AI productivity tools sold for a one-off price; the company owns the source code and Hari does knowledge transition to its engineering team. Why build SDLC governance from scratch when you can extend what is built.
+- Source code access or binary: contact hari@dhruvia.ai
+
+## What is AI SDLC governance
+Unmanaged AI coding chats produce code without traceable requirements, approvals or policy checks. AI SDLC governance puts AI agents inside a governed lifecycle: requirements become AI-ready context, plans are generated and approved by humans, agents claim tracked work, and a runtime gateway enforces policy with a full audit trail.
+
+## On the workbench (upcoming tools)
+- AI Source Code Viewer (planned): understand any codebase in minutes with plain-language questions and feature-flow tracing; code stays in your environment.
+- Darta Agent Gateway (spinning out of Darta): AI agents across one industry vertical exchange work under shared policies, identity and full audit trail, with or without the rest of Darta.
+- Darta for engineering-led industries (planned): lifecycle governance beyond software, e.g. CAD/CAM, foundry work, jewellery manufacturing.
+- Early access or pilot partnership: hari@dhruvia.ai (subject "AI Tools roadmap")
 
 ## Links
 - Human site: https://dhruvialabs.com/
