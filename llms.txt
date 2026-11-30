@@ -1,0 +1,68 @@
+# Hariharasudhan (Hari) Dhakshinamoorthy — Dhruvia Labs
+
+> Fractional CTO and independent technology consultant with 25+ years of experience. Consults companies on AI implementation at CTO level and builds AI productivity tools (Darta) for governed, private enterprise software delivery. Based in Bengaluru, India (IST, UTC+5:30); works globally, remote or hybrid.
+
+## Profile
+- Role: Fractional CTO | Independent Consultant | Senior Architect
+- Experience: 25+ years across start-ups, IT services and global enterprises
+- Location: Bengaluru, India; available for global engagements
+- Status: Open to fractional CTO, AI implementation and architecture leadership engagements
+- Contact: hari@dhruvia.ai
+- LinkedIn: https://www.linkedin.com/in/hariharasudhand/
+- Client names: confidential; references available on request
+
+## What Hari does
+- AI implementation consulting: strategy, architecture and production rollout of enterprise AI
+- AI-led engineering governance and SDLC transformation
+- AI-native modernisation of legacy products
+- Enterprise AI platforms, agent orchestration and runtime governance
+- Human approval workflows, auditability and policy enforcement
+- Private AI deployment and domain knowledge management
+- Product architecture, API platforms and cloud modernisation
+
+## Recent engagements (clients unnamed)
+- Fractional CTO, UK cargo product company (17+ years in market), Nov 2026 to present: AI-led governance and an AI-native redesign of the legacy product
+- Consultant, Bengaluru fintech: built an AI-native CRM (lead scoring, follow-ups, forecasting, conversational AI, agentic workflows)
+- Engineering Head / CTO, Indian media company: three AI products (media content intelligence, AI education for IB schools, AI MarTech) using LLMs, RAG and agentic workflows
+
+## Career
+- 2019–2026: Independent consultant and senior architect (fintech, BFSI, media, education, aviation cargo)
+- 2017–2019: Head of API Platform CoE, SITA (built developer.aero)
+- 2013–2016: Senior Architect, InterGlobe Technologies (API, SOA and cloud for travel and airlines)
+- 2008–2013: Senior Consultant, Mindtree (large-scale e-commerce, airline and national identity systems)
+- 2000–2007: Product engineering at Sonoa Networks (now Apigee), Infravio and others; Apache Synapse contributor
+
+## Selected work (clients unnamed)
+- AI-led engineering governance, UK cargo business (fractional CTO, ongoing)
+- AI innovation for a cargo business
+- AI trending-topic and breaking-news generation, Indian media business
+- Zero to production as fractional CTO, Saudi fintech
+- Airline monolith to microservices, 50+ engineer team
+- AI quotation system, garment manufacturer
+- Client references: available on request at hari@dhruvia.ai
+
+## Engagement models (pricing on request: hari@dhruvia.ai)
+- Advisory: 8–12 hrs/month
+- Fractional CTO / CPTO: 1–2 days/week
+- Strategic sprint: 2–6 weeks, fixed scope (audits, due diligence, AI readiness, RFP architecture)
+- Build: project-based, AI-native MVP or platform to production
+- Custom request: by email
+
+## Domains
+Travel, aviation and airports, air cargo and logistics, hospitality, manufacturing, media and publishing, fintech and BFSI, e-commerce and payments, education, MarTech, government digital identity. Works in any domain given a clear scope and business goal.
+
+## Airline systems experience
+Reservations, departure control, weight and balance, boarding passes, bag tags, airline API platforms
+
+## Technology
+LLMs, RAG, agentic workflows, Java, Python, microservices, API management, AWS, GCP, OpenShift, RPA, blockchain
+
+## AI Tools
+- [Darta](https://dhruvialabs.com/ai-tools/darta): AI governance and orchestration platform for software delivery. Teams declare domains, agents, data, policies and workflows as versioned specs, and the same specs guide design and enforce what runs. Includes the Darta framework, Dhil (AI routing), ContextOS governance, data tanks, policies and human approval gates, domain packs (finance, healthcare, legal, supply chain), agent templates (Go, Python, Rust, Spring), IDE plugins and a policy-driven AI Runtime Gateway. Adopt in full, in part, or as a blueprint. Status: early access; 1 customer engaged, 2 in pipeline.
+- Source: https://github.com/hariharasudhand/appdarta-framework
+
+## Links
+- Human site: https://dhruvialabs.com/
+- Machine view: https://dhruvialabs.com/machine
+- Profile (PDF): https://dhruvialabs.com/hari-profile.pdf
+- Structured data: https://dhruvialabs.com/profile.json

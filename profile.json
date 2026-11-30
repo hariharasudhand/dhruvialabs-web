@@ -1,0 +1,187 @@
+{
+  "name": "Hariharasudhan (Hari) Dhakshinamoorthy",
+  "short_name": "Hari",
+  "company": "Dhruvia Labs",
+  "role": "Fractional CTO | Independent Consultant | Senior Architect",
+  "location": "Bengaluru, India",
+  "timezone": "IST (UTC+5:30)",
+  "experience": "25+ years",
+  "availability": "Open to fractional CTO, AI implementation and architecture leadership engagements; remote or hybrid, worldwide",
+  "contact": {
+    "email": "hari@dhruvia.ai",
+    "linkedin": "https://www.linkedin.com/in/hariharasudhand/",
+    "github": "https://github.com/hariharasudhand"
+  },
+  "services": [
+    {
+      "title": "AI implementation consulting",
+      "description": "Strategy, architecture and production rollout of enterprise AI, led at CTO level."
+    },
+    {
+      "title": "AI-led engineering governance",
+      "description": "SDLC transformation with human approval workflows, auditability and policy enforcement."
+    },
+    {
+      "title": "AI-native modernisation",
+      "description": "Redesigning legacy products around AI, without breaking what already works."
+    },
+    {
+      "title": "Enterprise AI platforms",
+      "description": "Agent orchestration, runtime governance, private AI deployment and domain knowledge management."
+    },
+    {
+      "title": "Product architecture",
+      "description": "API platforms, microservices and cloud modernisation built to scale."
+    },
+    {
+      "title": "Technical due diligence",
+      "description": "Audits, AI readiness assessments and RFP architecture before you commit capital."
+    }
+  ],
+  "recent_engagements": [
+    {
+      "title": "Fractional CTO \u00b7 UK cargo product company",
+      "period": "Nov 2026 \u2013 present",
+      "summary": "AI-led governance and an AI-native redesign of a legacy product with 17+ years in market."
+    },
+    {
+      "title": "Consultant \u00b7 Bengaluru fintech",
+      "period": null,
+      "summary": "Built an AI-native CRM: lead scoring, follow-ups, forecasting, conversational AI and agentic workflows."
+    },
+    {
+      "title": "Engineering Head / CTO \u00b7 Indian media company",
+      "period": null,
+      "summary": "Three AI products (media content intelligence, AI education for IB schools, AI MarTech) using LLMs, RAG and agentic workflows."
+    }
+  ],
+  "career": [
+    {
+      "period": "2019 \u2013 2026",
+      "role": "Independent consultant & senior architect",
+      "summary": "Fintech, BFSI, media, education and aviation cargo."
+    },
+    {
+      "period": "2017 \u2013 2019",
+      "role": "Head of API Platform CoE, SITA",
+      "summary": "Built developer.aero, the air transport industry's API platform."
+    },
+    {
+      "period": "2013 \u2013 2016",
+      "role": "Senior Architect, InterGlobe Technologies",
+      "summary": "API, SOA and cloud for travel and airlines."
+    },
+    {
+      "period": "2008 \u2013 2013",
+      "role": "Senior Consultant, Mindtree",
+      "summary": "Large-scale e-commerce, airline and national identity systems."
+    },
+    {
+      "period": "2000 \u2013 2007",
+      "role": "Product engineering",
+      "summary": "Sonoa Networks (now Apigee), Infravio and others; Apache Synapse contributor."
+    }
+  ],
+  "selected_work": [
+    "AI-led engineering governance, UK cargo business (fractional CTO, ongoing)",
+    "AI innovation for a cargo business",
+    "AI trending-topic and breaking-news generation, Indian media business",
+    "Zero to production as fractional CTO, Saudi fintech",
+    "Airline monolith to microservices, 50+ engineer team",
+    "AI quotation system, garment manufacturer"
+  ],
+  "client_names": "confidential; references available on request",
+  "engagement_models": [
+    {
+      "name": "Advisory",
+      "commitment": "8\u201312 hrs / month",
+      "description": "A senior sounding board for founders and CXOs on architecture, AI and hiring."
+    },
+    {
+      "name": "Fractional CTO / CPTO",
+      "commitment": "1\u20132 days / week",
+      "description": "Executive technology and product leadership embedded in your team."
+    },
+    {
+      "name": "Strategic sprint",
+      "commitment": "2\u20136 weeks, fixed scope",
+      "description": "Audits, due diligence, AI readiness and RFP architecture."
+    },
+    {
+      "name": "Build",
+      "commitment": "Project-based",
+      "description": "An AI-native MVP or platform taken all the way to production."
+    },
+    {
+      "name": "Custom request",
+      "commitment": "By email",
+      "description": "Something else in mind? Describe it and we'll shape it together."
+    }
+  ],
+  "pricing": "on request: hari@dhruvia.ai",
+  "domains": [
+    "Travel",
+    "Aviation & airports",
+    "Air cargo & logistics",
+    "Hospitality",
+    "Manufacturing",
+    "Media & publishing",
+    "Fintech & BFSI",
+    "E-commerce & payments",
+    "Education",
+    "MarTech",
+    "Government digital identity"
+  ],
+  "airline_systems": [
+    "Reservations",
+    "Departure control",
+    "Weight & balance",
+    "Boarding passes",
+    "Bag tags",
+    "Airline API platforms"
+  ],
+  "technology": [
+    "LLMs",
+    "RAG",
+    "Agentic workflows",
+    "Java",
+    "Python",
+    "Microservices",
+    "API management",
+    "AWS",
+    "GCP",
+    "OpenShift",
+    "RPA",
+    "Blockchain"
+  ],
+  "ai_tools": [
+    {
+      "name": "Darta",
+      "url": "https://dhruvialabs.com/ai-tools/darta",
+      "source": "https://github.com/hariharasudhand/appdarta-framework",
+      "description": "AI governance and orchestration platform for software delivery. Teams declare domains, agents, data, policies and workflows as versioned specs, and the same specs guide design and enforce what runs.",
+      "status": "early access; 1 customer engaged, 2 in pipeline"
+    },
+    {
+      "name": "AI Source Code Viewer",
+      "status": "Planned",
+      "description": "Understand any codebase in minutes. Ask questions in plain language, trace how a feature flows through the code, and get new engineers productive faster, with your code staying inside your environment."
+    },
+    {
+      "name": "Darta Agent Gateway",
+      "status": "Spinning out of Darta",
+      "description": "Already governing every agent inside Darta, now becoming its own product. The Agent Gateway lets AI agents across one industry vertical exchange work under shared policies, identity and a full audit trail, with or without the rest of Darta."
+    },
+    {
+      "name": "Darta for engineering-led industries",
+      "status": "Planned",
+      "description": "Lifecycle governance beyond software. Darta's specs, policies and approval gates for businesses that run on CAD/CAM, foundry work or jewellery manufacturing, so every change from design intent to approved production is governed."
+    }
+  ],
+  "links": {
+    "human": "https://dhruvialabs.com/",
+    "machine": "https://dhruvialabs.com/machine",
+    "llms_txt": "https://dhruvialabs.com/llms.txt",
+    "profile_json": "https://dhruvialabs.com/profile.json"
+  }
+}

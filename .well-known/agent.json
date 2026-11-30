@@ -1,0 +1,22 @@
+{
+  "name": "Hari \u2014 Dhruvia Labs",
+  "description": "Fractional CTO and AI implementation consultant (25+ years). Builds Darta, an AI governance platform for software delivery.",
+  "url": "https://dhruvialabs.com/",
+  "resources": {
+    "llms_txt": "https://dhruvialabs.com/llms.txt",
+    "profile_json": "https://dhruvialabs.com/profile.json",
+    "machine_view": "https://dhruvialabs.com/machine"
+  },
+  "actions": [
+    {
+      "name": "email",
+      "description": "Email Hari about an engagement",
+      "url": "mailto:hari@dhruvia.ai"
+    },
+    {
+      "name": "connect_linkedin",
+      "description": "Connect with Hari on LinkedIn",
+      "url": "https://www.linkedin.com/in/hariharasudhand/"
+    }
+  ]
+}
